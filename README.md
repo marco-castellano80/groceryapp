@@ -1,15 +1,18 @@
 # GroceryApp
 
-Android app that turns recipes into an organised shopping list.
+Android app that turns the recipes you choose into one organised shopping list.
 
 ## What it does
-- Pick your recipes for the week, the app builds the combined shopping list
-- Tick off items as you buy them, the list stays in sync
-- Retailer integration for price checking (Tesco)
-- Published build: signed APK and AAB, Play Store listing prepared
+* Pick your recipes and the number of people, the app scales every quantity and builds the combined shopping list
+* Tick off items as you buy them, keep several lists, reorder them by dragging
+* Order online with less typing: tap an item and the search for it is already done at Tesco, Sainsbury's or Asda, you add it to your basket and pay there
+* Save your own recipes with ingredients, a photo and a video link
+* Works offline, no account, no data collected
+
+GroceryApp is an independent app. It is not affiliated with, sponsored by or endorsed by any supermarket.
 
 ## Stack
-Android (WebView hybrid), HTML/JS, built end to end with AI-assisted development.
+Native Android: Kotlin, Jetpack Compose, Material 3. Built end to end with AI-assisted development.
 
 ## Status
-Working release, installable APK. This repo hosts the app website and privacy policy, the full development history is documented in the companion repo.
+In closed testing on Google Play. This repo hosts the app website and privacy policy.
