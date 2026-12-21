@@ -1,80 +1,262 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GroceryApp, Privacy Policy</title>
-<style>
-  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 720px;
-         margin: 0 auto; padding: 24px; line-height: 1.6; color: #1c1c1e; }
-  h1 { font-size: 1.6em; } h2 { font-size: 1.2em; margin-top: 1.5em; }
-</style>
+<title>GroceryApp, the weekly shop without the dread</title>
+<meta name="description" content="Say who you cook for, get a week of meals and one finished shopping list. Every item opens already searched on your supermarket's website. Android, UK, free during the test.">
+<meta name="theme-color" content="#FFC93C">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Gabarito:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>GroceryApp</h1>
-<p>GroceryApp is an Android shopping list and recipe app: pick your recipes,
-get the shopping list built for you with scaled quantities, and order the
-ingredients from your favourite UK grocer. Offline, no account, no ads.</p>
-<p>Contact: <a href="mailto:marketingcastellano@gmail.com">marketingcastellano@gmail.com</a></p>
+<a class="skip" href="#main">Skip to the page</a>
 
-<hr>
+<div class="navwrap"><nav aria-label="Main">
+  <a class="logo" href="#top"><img src="img/icon.svg" alt="" width="36" height="36">GroceryApp</a>
+  <a class="link" href="#how">How it works</a>
+  <a class="link" href="#you">Looking after you</a>
+  <a class="link" href="#questions">Questions</a>
+  <a class="btn small" href="#join">Join the test</a>
+</nav></div>
 
-<h1>Privacy Policy</h1>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="words">
+      <h1>It’s 6pm and you still don’t know what’s for tea.</h1>
+      <p class="lead">There’s half an onion in the fridge. You’d happily cook something decent if somebody else did the thinking, the adding up and the typing of every last ingredient into a search bar.</p>
+      <p class="acts"><a class="btn" href="#join">Join the free test</a><a class="more" href="#how">See how it works</a></p>
+      <p class="fine">For Android phones in the UK. No account, no ads.</p>
+    </div>
+    <svg class="art" viewBox="0 0 620 660" role="img" aria-label="A phone showing a planned week of meals, standing in a paper bag full of groceries">
+      <defs>
+        <clipPath id="scr"><rect x="209" y="37" width="242" height="538" rx="26"/></clipPath>
+        <linearGradient id="bread" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F0B265"/><stop offset="1" stop-color="#CF8438"/></linearGradient>
+        <linearGradient id="kraft" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DDA56C"/><stop offset="1" stop-color="#C98C50"/></linearGradient>
+      </defs>
+      <circle cx="318" cy="330" r="292" fill="#FFDE80"/>
+      <ellipse cx="325" cy="634" rx="235" ry="17" fill="#E5A81F"/>
+      <!-- leek -->
+      <g transform="rotate(-15 150 330)">
+        <path d="M150 330C96 250 78 160 60 92c44 38 74 92 92 150C148 170 146 112 160 48c22 62 24 128 16 196 18-52 42-92 78-122-16 84-36 150-68 208z" fill="#3F9A5E"/>
+        <path d="M160 48c22 62 24 128 16 196l-8 86h14c32-58 54-126 72-208-36 30-60 70-78 122 8-68 6-134-16-196z" fill="#2B7A47"/>
+        <path d="M146 300h42l-4 180h-34z" fill="#F4F8E4"/><path d="M170 300h18l-4 180h-14z" fill="#D5E3B4"/>
+      </g>
+      <!-- baguette -->
+      <g transform="translate(24 0) rotate(20 505 300)">
+        <rect x="462" y="66" width="78" height="450" rx="39" fill="url(#bread)"/>
+        <g fill="none" stroke="#FBE0B0" stroke-width="13" stroke-linecap="round"><path d="M480 130l42 28M480 200l42 28M480 270l42 28M480 340l42 28"/></g>
+      </g>
+      <!-- carrots -->
+      <g transform="translate(16 -10) rotate(4 470 330)">
+        <path d="M452 262c-22-34-22-62-8-92 8 24 14 44 18 66 4-26 14-46 32-62 2 34-6 62-22 90z" fill="#3F9A5E"/>
+        <path d="M430 266c22-14 50-14 70 0-2 90-14 160-34 220-22-60-34-130-36-220z" fill="#F2792B"/>
+        <path d="M474 257c10 1 18 4 26 9-2 90-14 160-34 220 10-76 14-150 8-229z" fill="#D65F17"/>
+        <path d="M436 318h26M446 366h24" stroke="#D65F17" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <!-- phone -->
+      <rect x="198" y="26" width="264" height="560" rx="38" fill="#17332A"/>
+      <image href="img/week.webp" x="209" y="37" width="242" height="538" preserveAspectRatio="xMidYMin slice" clip-path="url(#scr)"/>
+      <!-- tomatoes -->
+      <g><circle cx="166" cy="432" r="50" fill="#E4472B"/><path d="M190 388a50 50 0 0 1-32 93 62 62 0 0 0 32-93z" fill="#B9321A"/><path d="M166 392l-24-8 18-4 4-18 8 17 20-2-14 13 6 16z" fill="#2B7A47"/><ellipse cx="146" cy="420" rx="9" ry="14" fill="#FF8A6B" transform="rotate(25 146 420)"/></g>
+      <g><circle cx="488" cy="446" r="42" fill="#E4472B"/><path d="M508 409a42 42 0 0 1-27 78 52 52 0 0 0 27-78z" fill="#B9321A"/><path d="M488 412l-20-7 15-3 4-15 6 14 17-1-12 11 5 13z" fill="#2B7A47"/></g>
+      <!-- bag -->
+      <path d="M102 450l26 14 26-14 26 14 26-14 26 14 26-14 26 14 26-14 26 14 26-14 26 14 26-14 26 14 26-14 26 14 26-14 24 14-22 172H124z" fill="url(#kraft)"/>
+      <path d="M476 464l26-14 26 14 14-8-22 180H458z" fill="#B47A41"/>
+      <g transform="translate(262 506)" fill="none" stroke="#17332A" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0h18l16 56h52l11-40H24"/><circle cx="42" cy="78" r="7"/><circle cx="78" cy="78" r="7"/><circle cx="104" cy="2" r="19" fill="#2F8F55" stroke="#fff" stroke-width="5"/><path d="M96 2l6 7 11-13" stroke="#fff" stroke-width="5"/></g>
+    </svg>
+  </div>
+</header>
+
+<main id="main">
+<section class="panel dark" id="pain">
+  <div class="wrap">
+    <div class="head">
+      <h2>The shop beats you before you’ve cooked a thing</h2>
+      <p>You had good intentions on Sunday. Then you opened the supermarket website.</p>
+    </div>
+    <div class="cards">
+      <article>
+        <div class="pic search" aria-hidden="true"><b>onions</b><b>garlic</b><b>chopped tomatoes</b><b>the other tomatoes</b><b class="on">minced be<i></i></b></div>
+        <h3>You type every ingredient by hand</h3>
+        <p>Onions. Scroll. Add. Garlic. Scroll past the garlic bread, add. You’re nine ingredients in and that was only Monday.</p>
+      </article>
+      <article>
+        <div class="pic sums" aria-hidden="true"><span>spag bol, 4 people <b>360 g?</b></span><span>carbonara <b>+ 180 g</b></span><span>pasta bake <b>+ some</b></span><span class="t">so, spaghetti: <b>2 packs? 3?</b></span></div>
+        <h3>You do the sums in your head</h3>
+        <p>Three dinners use pasta, one of them feeds four and the little one eats half a plate. You guess, so you buy too much of one thing and run out of another.</p>
+      </article>
+      <article>
+        <div class="pic plate" aria-hidden="true"><svg viewBox="0 0 240 130"><ellipse cx="120" cy="104" rx="98" ry="16" fill="#0C211A"/><ellipse cx="120" cy="96" rx="96" ry="19" fill="#F3F6F0"/><ellipse cx="120" cy="93" rx="66" ry="11" fill="#D9E2D6"/><path d="M78 40c0-20 84-20 84 0 0 8-6 10-6 14l4 34H80l4-34c0-4-6-6-6-14z" fill="#E0A052"/><path d="M87 43c0-12 66-12 66 0 0 6-5 8-5 12l3 26H89l3-26c0-4-5-6-5-12z" fill="#F8DDA6"/></svg></div>
+        <h3>You give up on dinner, then on yourself</h3>
+        <p>By Thursday there’s nothing in, so it’s toast over the sink and a promise to start again next week. The same thing happens next week.</p>
+      </article>
+    </div>
+    <p class="turn">You’re not lazy and you’re not bad at this. The weekly shop asks for a load of admin from someone who has just finished work.</p>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <div class="head">
+      <h2>So hand the admin to your phone</h2>
+      <p>GroceryApp plans the meals and writes the list. You keep the nice part, which is eating.</p>
+    </div>
+
+    <div class="step">
+      <div class="phone"><img src="img/household.webp" alt="The app asks who you are cooking for: Marco, Sara and two children, each with their own portion" width="640" height="1422" loading="lazy"></div>
+      <div><h3>Say who’s at the table</h3>
+      <p>Add the adults and the children, your weekly budget and any allergens you avoid. A six year old doesn’t eat like a grown man, so the app counts a smaller portion and you buy less food that nobody finishes.</p></div>
+    </div>
+
+    <div class="step flip">
+      <div class="phone"><img src="img/week.webp" alt="A planned week with lunch and dinner for each day, showing cost, calories and protein" width="640" height="1422" loading="lazy"></div>
+      <div><h3>Get a week of real dinners</h3>
+      <p>Cottage pie, chicken curry, spag bol, a proper carbonara. Every dish shows an estimated cost before you commit to it. Don’t fancy Wednesday? Tap it and swap it for something else.</p></div>
+    </div>
+
+    <div class="step">
+      <div class="phone cut"><img src="img/list.webp" alt="A shopping list with exact amounts: spaghetti 360 g, guanciale 200 g, eggs 4" width="640" height="734" loading="lazy"></div>
+      <div><h3>One list, already added up</h3>
+      <p>If three dishes need onions, the list has one line for onions with the total next to it. Tick off what’s in the cupboard and it stays out of your order.</p></div>
+    </div>
+
+    <div class="step flip">
+      <div class="shop" aria-hidden="true">
+        <div class="bar"><span></span><span></span><span></span><em>your supermarket’s website</em></div>
+        <div class="q">minced beef 500 g</div>
+        <div class="res"><i></i><i class="pickd">Add</i><i></i></div>
+        <div class="next">Next on your list: <b>chopped tomatoes</b></div>
+      </div>
+      <div><h3>Each item opens already searched</h3>
+      <p>Choose Tesco, Sainsbury’s or Asda. The app opens the first ingredient on their website with the search done. You add the one you like, come back, and the next is waiting. You pay on their site, with your own account, and they bring it to your door.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="panel care" id="you">
+  <div class="wrap two">
+    <div>
+      <h2>Eating well is how you look after yourself on an ordinary Tuesday</h2>
+      <p>If you’d like, tell the app your age, height, weight and how often you train. It works out roughly how many calories and how much protein you need each day, then sizes your portions and the shop to match.</p>
+      <p>Build some muscle, lose a bit of weight or stay exactly as you are. The person next to you can have a different goal and you’ll both eat the same curry.</p>
+      <p>Children get a smaller portion for their age and never a weight goal.</p>
+      <p class="fine">The figures are estimates from UK reference values and standard formulas. They’re a guide, not medical or dietary advice. If you have a health condition, talk to your GP first.</p>
+    </div>
+    <img class="needs" src="img/needs.webp" alt="A summary of what each person needs a day, for example Marco about 2,670 kcal and 112 g of protein" width="640" height="854" loading="lazy">
+  </div>
+</section>
+
+<section class="food">
+  <div class="wrap head"><h2>Dinners you’d actually look forward to</h2>
+  <p>There are 52 recipes inside, with photos and simple steps, and you can add your own. Prices are our estimates for one portion, December 2026.</p></div>
+  <ul class="dishes">
+    <li><img src="img/spag_bol.webp" alt="" loading="lazy" width="660" height="440"><b>Spag bol</b><span>£1.33</span></li>
+    <li><img src="img/chicken_curry.webp" alt="" loading="lazy" width="660" height="440"><b>Chicken curry</b><span>£1.50</span></li>
+    <li><img src="img/lentil_soup.webp" alt="" loading="lazy" width="660" height="440"><b>Lentil and carrot soup</b><span>46p</span></li>
+    <li><img src="img/carbonara.webp" alt="" loading="lazy" width="660" height="440"><b>Carbonara</b><span>£2.20</span></li>
+    <li><img src="img/chilli_con_carne.webp" alt="" loading="lazy" width="660" height="440"><b>Chilli con carne</b><span>£1.20</span></li>
+    <li><img src="img/baked_salmon.webp" alt="" loading="lazy" width="660" height="440"><b>Baked salmon and greens</b><span>£3.44</span></li>
+    <li><img src="img/tuna_pasta_bake.webp" alt="" loading="lazy" width="660" height="440"><b>Tuna pasta bake</b><span>£1.16</span></li>
+    <li><img src="img/chicken_traybake.webp" alt="" loading="lazy" width="660" height="440"><b>Chicken traybake</b><span>£1.72</span></li>
+  </ul>
+</section>
+
+<section class="panel join" id="join">
+  <div class="wrap two">
+    <div>
+      <h2>Come and try it before everyone else</h2>
+      <p>GroceryApp is in testing and we’re looking for a few people in the UK with an Android phone. You get the whole app for free, and we get to hear what annoys you.</p>
+      <p class="acts"><a class="btn" href="mailto:marketingcastellano@gmail.com?subject=I%27d%20like%20to%20test%20GroceryApp&body=Hi%2C%20I%27d%20like%20to%20test%20GroceryApp.%0A%0AThe%20Google%20account%20on%20my%20Android%20phone%20is%3A%20%0A">Email us to join</a></p>
+      <p class="fine">We only use your email address to send the invitation and hear how the test went.</p>
+    </div>
+    <ol>
+      <li>Send us the Google account you use on your phone.</li>
+      <li>We reply with a link. Open it, accept, and install the app from Google Play.</li>
+      <li>Keep it on your phone for at least two weeks, and plan a real shop with it.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="panel dark" id="questions">
+  <div class="wrap narrow">
+    <h2>Fair questions</h2>
+    <details><summary>Is it free?</summary><p>Yes, the whole app is free during the test. There are no ads.</p></details>
+    <details><summary>Does it put the shopping in my basket for me?</summary><p>No. It opens each item already searched on your supermarket’s website and you tap add. You choose the brand and the pack size, and you pay on their site as usual.</p></details>
+    <details><summary>What happens to my details?</summary><p>They stay on your phone. There’s no account, and we never see your lists, your weight or your children’s names. The <a href="privacy.html">privacy policy</a> explains it in plain words.</p></details>
+    <details><summary>Can I trust it with an allergy?</summary><p>Use it to narrow things down, then read the label. The app leaves out recipes whose ingredients contain, or may contain, what you avoid, but it works from typical products and yours may be different.</p></details>
+    <details><summary>How accurate are the prices?</summary><p>They’re estimates of UK shelf prices from December 2026, without loyalty card offers. If your shop charges something else, tap the price and change it.</p></details>
+    <details><summary>Is there an iPhone version?</summary><p>Not yet. It’s Android only for now.</p></details>
+    <p class="contact">Something else? Write to <a href="mailto:marketingcastellano@gmail.com">marketingcastellano@gmail.com</a></p>
+  </div>
+</section>
+<section class="policy" id="privacy"><div class="wrap"><h2>Privacy policy</h2><p>Your lists, recipes and household details stay on your phone. We collect nothing.</p><details><summary>Read the full privacy policy</summary><div>
 <p><em>Last updated: 21 December 2026</em></p>
 
 <p>GroceryApp is a shopping list, recipe and meal planning app. This policy
 explains, in plain words, what data the app handles:
 <strong>none leaves your device.</strong></p>
 
-<h2>Data we collect</h2>
+<h3>Data we collect</h3>
 <p>We collect nothing. GroceryApp does not send, share or sell any personal
 data. There is no account, no sign up, no analytics, no advertising and no
 tracking of any kind. We, the developer, never see what you type into the app.</p>
 
-<h2>Where your lists and recipes live</h2>
-<p>Your shopping lists, recipes and photos are saved only in the app's private
+<h3>Where your lists and recipes live</h3>
+<p>Your shopping lists, recipes and photos are saved only in the app’s private
 storage on your device. They are never uploaded anywhere by the app. If you
-uninstall the app, this data is deleted (unless included in your device's own
+uninstall the app, this data is deleted (unless included in your device’s own
 Android backup, which is managed by Google and your device settings).</p>
 
-<h2>Meal planner and household details</h2>
+<h3>Meal planner and household details</h3>
 <p>In app versions that include the meal planner, you can choose to describe
 the people you cook for, so the app can size portions and estimate daily
 calories and protein. This is optional. For an adult you may enter a name,
 sex, age, height, weight, how many days a week they train and a goal. For a
 child you may enter a name, sex and age. You can also enter your weekly budget
 and the allergens you avoid.</p>
-<p>These details stay on your device, in the app's private storage. They are
+<p>These details stay on your device, in the app’s private storage. They are
 never sent to us or to anyone else, and the app keeps them out of Android
-cloud backup. To delete them, open the plan, choose "Change my answers" and
-remove the person, or clear the app's storage in your phone settings, or
+cloud backup. To delete them, open the plan, choose “Change my answers” and
+remove the person, or clear the app’s storage in your phone settings, or
 uninstall the app.</p>
 <p>The calorie, protein and allergen figures are estimates to help you shop
 and plan. They are not medical or dietary advice. Always check the label of
 what you buy.</p>
 
-<h2>Internet access</h2>
+<h3>Internet access</h3>
 <p>The app uses the internet only for two things you explicitly start:</p>
 <ul>
   <li>downloading a recipe photo or video thumbnail from a link you provide;</li>
-  <li>opening the website of the supermarket you chose (Tesco, Sainsbury's or
+  <li>opening the website of the supermarket you chose (Tesco, Sainsbury’s or
       Asda) in your browser when you tap an item to order. From that point on,
-      that supermarket's own privacy policy applies, for example
-      <a href="https://www.tesco.com/help/privacy-and-cookies/">Tesco's</a>.
+      that supermarket’s own privacy policy applies, for example
+      <a href="https://www.tesco.com/help/privacy-and-cookies/">Tesco’s</a>.
       GroceryApp is independent and not affiliated with any supermarket.</li>
 </ul>
 
-<h2>Children</h2>
+<h3>Children</h3>
 <p>The app is not directed at children and collects no data from anyone,
-including children. A parent or carer may enter a child's name, sex and age
+including children. A parent or carer may enter a child’s name, sex and age
 in the meal planner to size portions. That information stays on the device
 like everything else.</p>
 
-<h2>Changes</h2>
+<h3>Changes</h3>
 <p>If this policy ever changes, the updated version will be published at this
 same address before the change takes effect.</p>
 
-<h2>Contact</h2>
+<h3>Contact</h3>
 <p>Questions? Email <a href="mailto:marketingcastellano@gmail.com">marketingcastellano@gmail.com</a>.</p>
+</div></details></div></section>
+</main>
+
+<footer><div class="wrap">
+  <a class="logo" href="#top"><img src="img/icon.svg" alt="" width="36" height="36">GroceryApp</a>
+  <p><a href="#privacy">Privacy policy</a><a href="credits.html">Photo credits</a><a href="mailto:marketingcastellano@gmail.com">Contact</a></p>
+  <p class="fine">GroceryApp is independent. It isn’t affiliated with or endorsed by Tesco, Sainsbury’s or Asda. You order on the retailer’s own website, with your own account. Google Play is a trademark of Google LLC.</p>
+</div></footer>
 </body>
 </html>
